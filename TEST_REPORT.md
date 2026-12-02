@@ -28,6 +28,10 @@
 
 **0 cacat.** Tidak ada KRITIS / SEDANG / RINGAN. Tidak ada fixer yang diperlukan.
 
+## Grade-local (dicoba tester, tidak tersedia untuk bounty ini)
+
+`makefun grade-local --kit . --bot <repo> --driver process` menjawab: scorer dan reference data bounty program/v1 ini **tidak dipublikasikan di kit** — house yang menilai dari competition directory-nya. Jadi tidak ada dev grade lokal (11 game vs house texts) yang bisa dijalankan di sini; verifikasi determinisme + gate + kriteria brief di atas adalah verifikasi terkuat yang tersedia sebelum submit. Status final entry akan terlihat di status submission setelah submit (server yang menilai).
+
 ## Verdict: LAYAK SUBMIT
 
 Entry memenuhi gate program dan kuat di semua kriteria brief (k1 lolos; k2–k5 masing-masing 4/5). Lanjut ke mock judge vs top rank.
