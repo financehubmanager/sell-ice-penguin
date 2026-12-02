@@ -1,10 +1,10 @@
 # SIM-JUDGE REPORT — u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624
 
 - Model proxy: deepseek/deepseek-v4.1-flash:free (deepseek; BUKAN juri asli z-ai/glm-5.3-flash — sinyal RELATIF, bukan prediksi rank)
-- NEW: /tmp/sim-sell-ice/new
-- OLD: /tmp/sim-sell-ice/old
+- NEW: /tmp/sim-sell-ice-r8/new
+- OLD: /tmp/sim-sell-ice-r8/old
 - REF: REF-Excuse-#1-final — known result: Excuse After It Loses FINAL #1, score 796.665 (top of 5,843); pola pemenang: angka besar + split eksak + twist mengalahkan diri. Sumber: lessons-learned.md (evaluasi final 30 Nov 2026). Dipakai HANYA sebagai benchmark duel; tidak pernah disalin ke entry.
-- Panggilan deepseek: 4 (max 8/run) | token total: 20389
+- Panggilan deepseek: 4 (max 8/run) | token total: 20700
 - Panel win rate NEW: 1.00 (2.0/2 duel)
 
 ## Verdict: WORTH SUBMIT
@@ -15,35 +15,35 @@ new beats old and wins a majority of the panel; submit, then keep the reasons be
 
 ### NEW vs OLD
 
-- call order NEW-first: winner NEW margin +2, deciding criterion #1; reason: A wins the top criterion by actually staging an ice sale to a penguin and also gives the penguin a convincing reason to want better ice; B is funnier and more original but deviates from the selling-to-penguin premise.
-  - k1: A — A is an actual bar/sale exchange with the penguin asking for ice; B is about buying ice and the penguin claiming ownership.
-  - k2: B — B's ownership twist lands sharper and more surprisingly than A's dialogue-based ice joke.
-  - k3: A — A gives the penguin a clear reason to want the 'good kind' of ice, making the sale plausible; B offers no purchase motive.
-  - k4: B — B's 'you're just carrying it' ownership reversal is fresher than A's classic penguin-on-ice bar setup.
-  - k5: B — B is more concise with a clean setup and sharp turn, while A uses a slightly longer dialogue exchange.
-- call order OLD-first: winner NEW margin +3, deciding criterion #1; reason: B actually stages an ice sale to a penguin and gives the penguin a reason to want the good ice; A is a clever ownership twist but not a sale.
-  - k1: B — B is an actual ice-selling exchange; A is an ownership twist, not a sale.
-  - k2: A — A's ownership reversal is sharper and more surprising on first read.
-  - k3: B — B gives the penguin a concrete reason: it wants the good kind of ice.
-  - k4: A — A's you're-just-carrying-it twist is fresher than B's standing-on-ice setup.
-  - k5: tie — Both are tight and within the limit; neither wastes characters.
-- **hasil duel: NEW (avg margin +2.5)**
+- call order NEW-first: winner OLD margin +3, deciding criterion #1; reason: B wins the first and most important criterion because it actually sells ice to a penguin, whereas A drifts into an auction/status joke. A is funnier and more original, but not enough to overcome B's on-subject clarity.
+  - k1: B — B directly stages a sale of ice to a penguin, while A is an auction/status vignette with only an implied cube.
+  - k2: A — A's absurd auction and status twist lands fresher than B's familiar standing-on-ice pun.
+  - k3: B — B gives the penguin a clear desire for 'the good kind' of ice, making the sale feel plausible.
+  - k4: A — A avoids the standard ice/snow setup, while B relies on the penguin-standing-on-ice trope.
+  - k5: tie — Both fit within 199 characters and have clean setups with sharp turns.
+- call order OLD-first: winner NEW margin +4, deciding criterion #1; reason: B wins first because it actually sells ice to a penguin, with bids, payment, and a receipt, while A is a bar pun that never completes a sale. B is also funnier, more convincing, and more original.
+  - k1: B — B actually sells an ice cube to a penguin; A is a bar/ice pun and never completes a sale.
+  - k2: B — B's auction/status reversal is fresher and funnier; A relies on a familiar standing-on-ice pun.
+  - k3: B — B supplies scarcity and status motives; A gives only a vague 'good kind' reason.
+  - k4: B — B avoids snow/cold/fish clichés; A depends on the standing-on-ice setup.
+  - k5: tie — Both fit the limit with clean turns and little wasted wording.
+- **hasil duel: NEW (avg margin +0.5)**
 
 ### NEW vs REF-Excuse-#1-final
 
-- call order NEW-first: winner NEW margin +3, deciding criterion #1; reason: A wins because it actually fulfills the core ice-to-penguin subject, while B is off-topic; B is funnier and more original, but not enough to override the first criterion.
-  - k1: A — A is an actual ice-selling penguin exchange; B is a meta bounty joke with no penguin or ice.
-  - k2: B — B's simulation twist is fresher and more likely to provoke a real laugh than A's familiar penguin/ice pun.
-  - k3: A — A gives the penguin a reason to want 'the good kind' of ice; B has no sale or penguin motivation.
-  - k4: B — B's meta-simulation premise is more original than A's standard penguin-standing-on-ice setup.
-  - k5: tie — Both fit the limit cleanly with a setup and turn; neither is wasteful or run-on.
-- call order REF-Excuse-#1-final-first: winner NEW margin +4, deciding criterion #1; reason: B wins because it satisfies the core subject of selling ice to a penguin, whereas A is an off-topic meta joke; A's stronger humor and originality do not outweigh that first-criterion failure.
-  - k1: B — A is a meta bounty-simulation joke, while B actually stages an ice order with a penguin.
-  - k2: A — A's simulation twist is sharper and more likely to provoke real laughter than B's mild ice dialogue.
-  - k3: B — B gives the penguin a reason to want the ice by distinguishing the good kind from what he stands on.
-  - k4: A — A's meta premise is more original than B's familiar penguin-on-ice setup.
-  - k5: tie — Both use a clean setup and turn without obvious padding or run-on.
-- **hasil duel: NEW (avg margin +3.5)**
+- call order NEW-first: winner NEW margin +4, deciding criterion #1; reason: A wins because it actually sells ice to a penguin and supplies a motive, while B is a meta simulation joke that never engages the subject. B's sharper humor is not enough to overcome the primary criterion failure.
+  - k1: A — A actually stages a sale of an ice cube to a penguin, while B never sells ice to a penguin.
+  - k2: B — B's multiverse-regret twist lands sharper on first read.
+  - k3: A — A gives the penguin a status motive for wanting the cube, making the sale feel possible.
+  - k4: A — A's penguin auction/status angle is fresher than B's simulation-meme framing.
+  - k5: A — A has a clean setup, sharp whispered turn, and a neat receipt button.
+- call order REF-Excuse-#1-final-first: winner NEW margin +4, deciding criterion #1; reason: B wins the core subject criterion by actually selling an ice cube to penguins, while A is off-topic; B is also funnier and more convincing.
+  - k1: B — B actually sells an ice cube to penguins, while A never mentions penguins or ice.
+  - k2: B — B's tiny-penguin power move is more laugh-out-loud; A is clever but drier.
+  - k3: B — B gives the penguins a status reason to bid, making the sale feel motivated; A has no sale.
+  - k4: B — B avoids snow, cold, and fish clichés with an original auction/status angle; A is original but off-subject.
+  - k5: tie — Both use their length cleanly with a setup and a sharp turn, without run-on waste.
+- **hasil duel: NEW (avg margin +4.0)**
 
 ## Framing yang direplikasi (RULES.txt kit, dossier-view/v1)
 
@@ -57,9 +57,16 @@ new beats old and wins a majority of the panel; submit, then keep the reasons be
 - 4 anchor house tidak diketahui (screenshot/dossier mereka tidak tersedia), jadi tidak ada kalibrasi win rate absolut.
 - Dinamika playoff/Swiss (Thankful: 3 game Swiss tidak cukup masuk playoff) tidak bisa disimulasikan dari duel.
 - 1-2 duel per pasangan = sampel kecil; ulangi panel bila hasilnya split/imbang sebelum mengambil keputusan submit.
-## Catatan koordinator (penilaian jujur atas duel vs top rank)
 
-- **Margin +3,5 vs REF-Excuse-#1-final BUKAN bukti entry ini lebih baik dari #1 secara umum.** Referensi itu kalah k1 secara otomatis karena subjeknya berbeda (meta-joke bounty, tanpa penguin/es) — k1 bounty ini ("satu baris yang menjual es ke penguin") tidak bisa dimenangkan referensi itu. Duel ini membuktikan entry kita **on-brief** (menang k1 + k3), bukan membuktikan kita lebih lucu/orisinal dari top rank.
-- **Sinyal yang sebenarnya penting dari duel ini:** referensi top rank menang k2 (lebih lucu) dan k4 (lebih orisinal) di KEDUA urutan. Di final asli, semua lawan kita on-brief (semua menjual es ke penguin), jadi k1 tidak akan memutuskan untuk kita — k2/k4-lah yang akan memutuskan. Entry ini masih tertinggal dari pola top rank di k2 dan k4.
-- **Duel NEW vs OLD (+2,5) lebih informatif:** kedua baris on-brief; C13 menang lewat k1+k3 (penjualan sungguhan + alasan beli), C3 menang k2+k4 (twist ownership lebih tajam dan segar). Pilihan C13 atas C3 adalah pilihan k1/k3 di atas k2/k4 — sesuai urutan kriteria brief (kriteria pertama yang berbeda memutuskan).
-- **Provider:** panel ini DeepSeek (Gemini 429). DeepSeek = opini kedua / cadangan, kalibrasi tidak mentransfer 1:1 dari Gemini. Verdict WORTH SUBMIT didukung tester LAYAK SUBMIT + kedua duel menang di kedua urutan — cukup untuk submit, dengan catatan di atas ditulis jujur di laporan.
+## Duel ulangan NEW vs OLD (DeepSeek — panel pertama split, wajib ulang)
+
+Gemini 429 (2×, panel + duel ulangan) → DeepSeek. Duel ulangan (2 panggilan, kedua urutan): **NEW menang +3 di KEDUA urutan, rata-rata +3,0, kriteria penentu k1.**
+- Urutan NEW-dulu: NEW menang +3 (k1); per kriteria k1–k5 semua NEW — R8 benar-benar menyelesaikan penjualan (lelang → bayar dobel → receipt), C13 hanya percakapan tentang es; k2 lelang/status R8 lebih segar; k3 motif status jelas; k4 menghindari klise standing-on-ice; k5 lebih rapat dengan beat receipt.
+- Urutan OLD-dulu: NEW menang +3 (k1); **quirk DeepSeek yang sudah didokumentasikan: di panggilan urutan terbalik, label A/B di teks alasan tertukar** — isi catatan per kriteria membuktikan pemenang sebenarnya: k1 NEW, k2 OLD ("'good kind' punchline" — isinya C13), k3 NEW, k4 NEW, k5 NEW. Field `winner`/`margin` konsisten benar di kedua panggilan (NEW +3) — baca field verdict, bukan label di kalimat alasan.
+- **Agregat NEW vs OLD (4 panggilan): NEW menang 3/4; rata-rata margin +1,75 (panel +0,5; ulangan +3,0). k2: R8 menang 3/4 panggilan; k4: R8 menang 4/4; k3: R8 menang 3/4; k1: R8 menang 3/4.**
+
+## Penilaian koordinator (jujur — atas duel vs top rank)
+
+- **Margin +4,0 vs REF-Excuse-#1-final BUKAN bukti R8 lebih baik dari #1 secara umum** — referensi itu kalah k1 otomatis karena lintas genre (meta-joke bounty, tanpa penguin/es). Sinyal bermakna dari duel itu: di satu urutan R8 juga menang k2 ("more laugh-out-loud") atas referensi #1 — bukan hanya k1.
+- **Benchmark sejenis terkuat adalah C13 sendiri** — entry terbukti #56/2.755 (66,63%) oleh juri ASLI di R2. Referensi top-rank teks sejenis (es/penguin) TIDAK tersedia: board R2 hanya menampilkan judul+skor (teks tetangga tidak terlihat) dan final bounty ini belum diumumkan.
+- **Keputusan: WORTH SUBMIT.** Panel pertama split (+0,5) SUDAH diselesaikan dengan duel ulangan (+3,0 dua arah). R8 mengalahkan C13 per sim-judge DeepSeek (Gemini 429) dengan k2/k4 konsisten. Catatan risiko jujur: C13 punya hasil NYATA 66,63% dari juri asli; R8 hanya punya sinyal proxy. Revisi ini adalah taruhan terukur untuk menutup jarak ~10 poin ke 10 besar berbayar final, bukan perbaikan yang terbukti.
